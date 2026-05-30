@@ -1,28 +1,23 @@
-# AI Champions
+<div align="center">
 
-**Reusable AI skills in `.md` — load into Cursor, Claude, or ChatGPT in one click.**
+<img src="https://img.shields.io/badge/AI-Champions-00d26a?style=for-the-badge&logoColor=white" alt="AI Champions" height="40">
 
-AI Champions is a practitioner community where operators, PMs, and engineers share how they actually use AI at work — through live sessions, sprints, and a growing library of plug-and-play skills.
+<br>
+<br>
+
+### Reusable AI skills in `.md`
+
+Load each one into **Cursor**, **Claude**, or **ChatGPT** in one click.
+
+<br>
+
+[![Skill Library](https://img.shields.io/badge/→_Skill_Library-browse_all_skills-1a1a2e?style=for-the-badge)](https://github.com/ai-champions-hub/skills)
+[![Platform](https://img.shields.io/badge/→_Platform-ai--champions-00b4d8?style=for-the-badge)](https://ai-champions-platform.vercel.app)
+
+</div>
 
 ---
 
-### Skill Library
+**AI Champions** is a practitioner community where operators, PMs, and engineers share how they actually use AI at work — through live sessions, sprints, and a growing library of plug-and-play skills.
 
-Every skill is a single `.md` file. Drop it into your tool of choice and get results immediately.
-
-Browse the full catalog → **[ai-champions-hub/skills](https://github.com/ai-champions-hub/skills)**
-
-### Quick start
-
-```
-1. Pick a skill from the catalog
-2. Copy or download the .md file
-3. Load it into Cursor, Claude, or ChatGPT
-```
-
-### Links
-
-| | |
-|---|---|
-| **Platform** | [ai-champions-platform.vercel.app](https://ai-champions-platform.vercel.app) |
-| **Skill Library** | [github.com/ai-champions-hub/skills](https://github.com/ai-champions-hub/skills) |
+🟢 **[skills](https://github.com/ai-champions-hub/skills)** — the open catalog of AI skills. Pick a `.md` file, load it into your tool, and go.
